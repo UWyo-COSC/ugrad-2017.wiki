@@ -2,6 +2,7 @@
 
 * [Colorado State University](#colorado-state-university)
 * [University of Colorado](#university-of-colorado)
+* [University of Utah](#university-of-utah)
 
 ## Colorado State University
 
@@ -120,4 +121,49 @@ INFO 4604 | Applied Machine Learning
 INFO 4611 | Mastery in Information Science: Ubiquitous Computer Experience Design
 MCDB 4520 | Bioinformatics & Genomics
 
-## Capstone: Software Engineering, Entrepreneurial Project, or Senior Thesis
+### Capstone: Software Engineering, Entrepreneurial Project, or Senior Thesis
+
+## University of Utah
+
+### Core Requirements
+
+Course  | Description
+--------|------------
+CS 1030 | Foundations of CS
+CS 1410 | Object-Orient. Prog.
+CS 2420 | Algrthms/Data Struct.
+CS 2100 | Discrete Structures
+CS 3500 | Software Practice I
+CS 3505 | Software Practice II
+CS 3810 | Computer Organization
+CS 4150 | Algorithms
+CS 4400 | Computer Systems
+
+### Electives: Choose Seven
+
+Course  | Description
+--------|------------
+CS 3100 | Models of Computation
+CS 3200 | Introduction to Scientific Computing
+CS 3470 | Scripting Language Design and Implementation
+CS 3540 | Human/Computer Interaction
+CS 3700 | Fundamentals of Digital System Design
+CS 3710 | Computer Design Laboratory
+CS 4190 | Programming Challenges
+CS 4230 | Parallel Programming
+CS 4300 | Artificial Intelligence
+CS 4480 | Computer Networks
+CS 4530 | Mobile Application Programming
+CS 4540 | Web Software Architecture
+CS 4600 | Introduction to Computer Graphics
+CS 4640 | Image Processing Basics
+
+### Theory Elective: Choose One
+
+Course  | Description
+--------|------------
+CS 3100 | Models of Computation
+CS 3200 | Scientific Computing
+
+### Capstone: Senior Capstone, or Undergraduate Research
+
