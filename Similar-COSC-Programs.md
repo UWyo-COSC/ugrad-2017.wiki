@@ -1,6 +1,7 @@
 # Peer Institutions
 
-[Colorado State University](#colorado-state-university)
+* [Colorado State University](#colorado-state-university)
+* [University of Colorado](#university-of-colorado)
 
 ## Colorado State University
 
@@ -49,3 +50,74 @@ CS470    | Computer Architecture
 CS475    | Parallel Programming
 
 ### Elective: Choose a CS-Related Course from CIS, ECE, MATH, PHIL, STAT
+
+## University of Colorado
+
+### Foundation Courses
+
+Course    | Description
+----------|------------
+CSCI 1000 | Computer Science as a Field of Work and Study
+CSCI 1300 | Computer Science 1: Starting Computing (or equivalent)
+CSCI 2270 | Computer Science 2: Data Structures
+CSCI 2400 | Computer Systems
+CSCI 3104 | Algorithms
+CSCI 3155 | Principles of Programming Languages
+CSCI 3308 | Software Development Methods and Tools
+
+### Core Courses: Choose Six
+
+Course    | Description
+----------|------------
+CSCI 3002 | Human-Centered Computing Foundations/User-Centered Design & Development
+CSCI 3010 | Programming Project Workshop
+CSCI 3202 | Introduction to Artificial Intelligence
+CSCI 3287 | Design & Analysis of Data Systems
+CSCI 3302 | Introduction to Robotics
+CSCI 3434 | Theory of Computation
+CSCI 3656 | Numerical Computation or APPM 4650, Intermediate Numerical Analysis 1 (only one of these will count towards the CSEN-BS)
+CSCI 3702 | Cognitive Science
+CSCI 3753 | Design & Analysis of Operating Systems
+CSCI 3832 | Machine Translation
+CSCI 4229 | Computer Graphics
+CSCI 4239 | Advanced Computer Graphics
+CSCI 4253 | Datacenter Scale Computing
+CSCI 4273 | Network Systems
+CSCI 4302 | Advanced Robotics
+CSCI 4314 | Algorithms for Molecular Biology
+CSCI 4413 | Computer Security & Ethical Hacking
+CSCI 4446 | Chaotic Dynamics
+CSCI 4448 | Object-Oriented Analysis and Design
+CSCI 4502 | Data Mining
+CSCI 4555 | Compiler Construction
+CSCI 4576 | High-Performance Scientific Computing 1
+CSCI 4586 | High-Performance Scientific Computing 2
+CSCI 4593 | Computer Organization
+CSCI 4753 | Computer Performance Modeling
+CSCI 4809 | Computer Animation
+ECEN 2350 | Digital Logic
+TLEN 5842 | Linux Systems Administration (formerly CSCI 4113 or TLEN 5833 Topics; only one of these will count toward the CSEN-BS)
+
+### Additional Courses: Use To Complete 58-Hour Requirement
+
+Course    | Description
+----------|------------
+CSCI 3112 | Human-Centered Computing Professional Development
+CSCI 3022 | Data Science Algorithms (can count for probability/statistics requirement OR CS elective credit, but not both)
+CSCI 4802 | Data Science Team Companion Course (up to 3 credits)
+CSCI 4810 | Seminar in Computational Biology
+CSCI 4830 | Special Topics in Computer Science
+CSCI 4831 | Special Topics in Algorithms
+CSCI 4900 | Upper Division, Undergraduate Independent Study
+APPM 4120 | Introduction to Operations Research
+ATLS 4120 | Mobile Application Development (formerly offered as ATLS 4519 Special Topics: Mobile App Dev; only one of these will count toward the CSEN-BS) 
+ATLS 4214 | Big Data Architecture (formerly offered as CSCI 4830 Special Topics: Big Data or ATLS 4519 Special Topics: Big Data; only one of these will count toward the CSEN-BS)
+ATLS 4320 | Mobile Application Development: Advanced Topics (formerly offered as ATLS 4519 Special Topics: Adv Mobile App Development; only one of these will count toward the CSEN-BS)
+ECEN 4313 | Concurrent Programming
+INFO 3504 | Problems in Information Science: Digital Identity
+INFO 4602 | Mastery in Information Science: Information Visualization
+INFO 4604 | Applied Machine Learning
+INFO 4611 | Mastery in Information Science: Ubiquitous Computer Experience Design
+MCDB 4520 | Bioinformatics & Genomics
+
+## Capstone: Software Engineering, Entrepreneurial Project, or Senior Thesis
