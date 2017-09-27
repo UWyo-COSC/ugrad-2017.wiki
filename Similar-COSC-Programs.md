@@ -4,6 +4,7 @@
 * [University of Colorado](#university-of-colorado)
 * [University of Utah](#university-of-utah)
 * [Harvey Mudd College](#harvey-mudd-college)
+* [Texas A&M University](#texas-a&m-university)
 
 ## Colorado State University
 
@@ -220,4 +221,52 @@ CS 189 | Programming Practicum (One unit per semester)
 ### Capstone: 2 semesters
 
 ### Colloquium: 4 semesters
+
+## Texas A&M University
+
+### Core
+
+Course   | Description
+---------|------------
+CSCE 181 | Introduction to Computing
+CSCE 121 | Introduction to Program Design and Concepts
+CSCE 221 | Data Structures and Algorithms
+CSCE 222 | Discrete Structures for Computing
+CSCE 312 | Computer Organization
+CSCE 313 | Introduction to Computer Systems
+CSCE 314 | Programming Languages
+CSCE 315 | Programming Studio
+CSCE 481 | Seminar
+CSCE 482 | Senior Capstone Design
+CSCE 411 | Analysis of Algorithms
+
+### Electives: Choose Six, at least one from Systems, Software, and Information
+
+Course   | Track       | Description
+---------|-------------|-------------
+CSCE 411 | Algorithms  | Analysis of Algorithms
+CSCE 433 | Algorithms  | Formal Languages and Automata
+CSCE 440 | Algorithms  | Quantum Algorithms
+CSCE 442 | Algorithms  | Scientific Programming
+CSCE 410 | Systems     | Operating Systems
+CSCE 456 | Systems     | Real-Time Computing 
+CSCE 462 | Systems     | Microcomputer Systems 
+CSCE 463 | Systems     | Networks & Distributed Prog. 
+CSCE 464 | Systems     | Wireless and Mobile Systems 
+CSCE 465 | Systems     | Computer & Network Security 
+CSCE 469 | Systems     | Advanced Computer Architecture
+CSCE 431 | Software    | Software Engineering
+CSCE 434 | Software    | Compiler Design 
+CSCE 435 | Software    | Parallel Computing 
+CSCE 438 | Software    | Distributed Objects Programming 
+CSCE 451 | Software    | Software Reverse Engineering
+CSCE 310 | Information | Database Systems
+CSCE 420 | Information | Artificial Intelligence
+CSCE 436 | Information | Computer-Human Interaction 
+CSCE 441 | Information | Computer Graphics
+CSCE 443 | Information | Game Development
+CSCE 444 | Information | Structures of Interactive Information 
+CSCE 445 | Information | Computers and New Media 
+CSCE 452 | Information | Robotics and Spatial Intelligence 
+CSCE 470 | Information | Information Storage and Retrieval
 
