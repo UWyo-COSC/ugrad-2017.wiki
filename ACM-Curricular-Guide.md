@@ -6,7 +6,30 @@ The ACM provides a curricular guide for computer science programs. The CS Body o
 
 Their intent is that a COSC program should include **all** of the Core Tier-1 topics, at least 90% of the Core Tier-2 topics, and a sufficient amount of Electives. The coverage is measured using instructional "hours" (really 50-minute lectures). Topics are broken down into 18 *Knowledge Areas*, each of which consists of several *Knowledge Units*, each of which is associated with several *Learning Outcomes*. The learning outcomes are indicated as *Familiarity*, *Usage*, and *Assessment*, using a hierarchy that is similar to Bloom's taxonomy.
 
-The [complete ACM CS2013 report](http://www.acm.org/education/CS2013-final-report.pdf) is definitely worth reading. The basic Knowledge Areas and Knowledge Units are summarized in the following table:
+The [complete ACM CS2013 report](http://www.acm.org/education/CS2013-final-report.pdf) is definitely worth reading. The basic Knowledge Areas are summarized in the following table, and the Knowledge Units for each Knowledge Area can be seen in the following sections. Detailed information about learning outcomes is in the [ACM CS2013 report](http://www.acm.org/education/CS2013-final-report.pdf).
+
+Knowledge Area                             | Core-Tier1 Hours | Core-Tier2 Hours 
+-------------------------------------------|------------------|------------------
+AL-Algorithms and Complexity               | 19               | 9
+AR-Architecture and Organization           | 0                | 16
+CN-Computational Science                   | 1                | 0
+DS-Discrete Structures                     | 37               | 4
+GV-Graphics and Visualization              | 2                | 1
+HCI-Human-Computer Interaction             | 4                | 4 
+IAS-Information Assurance and Security     | 3                | 6
+IM-Information Management                  | 1                | 9
+IS-Intelligent Systems                     | 0                | 10
+NC-Networking and Communication            | 3                | 7
+OS-Operating Systems                       | 4                | 11
+PBD-Platform-based Development             | 0                | 0
+PD-Parallel and Distributed Computing      | 5                | 10
+PL-Programming Languages                   | 8                | 20
+SDF-Software Development Fundamentals      | 43               | 0
+SE-Software Engineering                    | 6                | 22
+SF-Systems Fundamentals                    | 18               | 9
+SP-Social Issues and Professional Practice | 11               | 5
+&nbsp;                                     |                  |
+Total Core Hours                           | 165              | 143
 
 ## Algorithms and Complexity (AL)
 
