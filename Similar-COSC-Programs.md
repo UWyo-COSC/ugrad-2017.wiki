@@ -5,6 +5,7 @@
 * [University of Utah](#university-of-utah)
 * [Harvey Mudd College](#harvey-mudd-college)
 * [Texas A&M University](#texas-am-university)
+* [Illinois](#illinois)
 
 ## Colorado State University
 
@@ -270,3 +271,8 @@ CSCE 445 | Information | Computers and New Media
 CSCE 452 | Information | Robotics and Spatial Intelligence 
 CSCE 470 | Information | Information Storage and Retrieval
 
+## Illinois
+[Details](https://cs.illinois.edu/academics/degree-program-options/bs-computer-science-engineering)
+[Flow Chart](https://cs.illinois.edu/sites/default/files/docs/CS%20ENG%20requirements%20flowchart%202015-04-01.pdf)
+
+### Core
