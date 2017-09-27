@@ -3,6 +3,7 @@
 * [Colorado State University](#colorado-state-university)
 * [University of Colorado](#university-of-colorado)
 * [University of Utah](#university-of-utah)
+* [Harvey Mudd College](#harvey-mudd-college)
 
 ## Colorado State University
 
@@ -166,4 +167,57 @@ CS 3100 | Models of Computation
 CS 3200 | Scientific Computing
 
 ### Capstone: Senior Capstone, or Undergraduate Research
+
+## Harvey Mudd College
+
+### Foundation Requirement
+
+Course           | Description
+-----------------|------------
+CS 60 (or CS 42) | Principles of Computer Science
+Math 55          | Discrete Mathematics
+CS 70            | Data Structures and Program Development
+CS 81            | Computability and Logic
+
+### Kernel Requirement
+
+Course | Description
+-------|------------
+CS 105 | Computer Systems
+CS 121 | Software Development
+CS 131 | Programming Languages
+CS 140 | Algorithms
+
+### Electives: Choose Nine
+
+Course | Description
+-------|------------
+CS 106 | Computer Science Education Research
+CS 111 | Domain-Specific Languages
+CS 124 | User Interface Design
+CS 125 | Computer Networks
+CS 132 | Compiler Design
+CS 133 | Databases
+CS 134 | Operating Systems
+CS 136 | Advanced Computer Architecture
+CS 137 | File Systems
+CS 141 | Advanced Topics in Algorithms
+CS 142 | Complexity Theory
+CS 144 | Scientific Computing
+CS 147 | Computer Systems Performance Analysis
+CS 151 | Artificial Intelligence
+CS 152 | Neural Networks
+CS 153 | Computer Vision
+CS 154 | Robotics
+CS 155 | Computer Graphics
+CS 156 | Parallel and Real-Time Computing
+CS 157 | Computer Animation
+CS 158 | Machine Learning
+CS 159 | Natural Language Processing
+CS 181 | Computer Science Seminar
+CS 189 | Programming Practicum (One unit per semester)
+
+### Capstone: 2 semesters
+
+### Colloquium: 4 semesters
 
