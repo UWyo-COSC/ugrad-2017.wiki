@@ -1,6 +1,6 @@
 # Peer Institutions
 
-[[Colorado State University|Colorado-State-University]]
+[Colorado State University|#Colorado-State-University]
 
 ## Colorado State University
 
