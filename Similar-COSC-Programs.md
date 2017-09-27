@@ -1,3 +1,7 @@
+# Peer Institutions
+
+[[Colorado State University|Colorado-State-University]]
+
 ## Colorado State University
 
 ### Basic Requirements
@@ -45,4 +49,3 @@ CS470    | Computer Architecture
 CS475    | Parallel Programming
 
 ### Elective: Choose a CS-Related Course from CIS, ECE, MATH, PHIL, STAT
-
