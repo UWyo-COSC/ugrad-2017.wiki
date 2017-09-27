@@ -4,7 +4,7 @@
 * [University of Colorado](#university-of-colorado)
 * [University of Utah](#university-of-utah)
 * [Harvey Mudd College](#harvey-mudd-college)
-* [Texas A&M University](#texas-a&m-university)
+* [Texas A&M University](#texas-am-university)
 
 ## Colorado State University
 
