@@ -4,3 +4,7 @@ Here are some resources to get started:
 * Local summary of [[ACM CC 2013|ACM-Curricular-Guide]].
 * Current [[prerequisite chain|Prerequisites-as-of-2017]].
 * [[COSC programs|Similar-COSC-Programs]] at some peer institutions.
+
+Here are some of the working topics for the committee:
+
+* [[Analysis of Existing COSC Courses|Course-Analysis]].
