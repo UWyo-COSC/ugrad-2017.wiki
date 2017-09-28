@@ -1,5 +1,3 @@
-COSC Course Analysis
-
 Course                  | Description                                                       | Instructor
 ------------------------|-------------------------------------------------------------------|-------------
 [[COSC 1010|COSC-1010]] | Introduction to Computer Science I                                | Anderson
