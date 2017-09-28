@@ -7,4 +7,5 @@ Here are some resources to get started:
 
 Here are some of the working topics for the committee:
 
+* Undergraduate Committee [[Meeting Summaries|Meeting-Summaries]].
 * [[Analysis of Existing COSC Courses|Course-Analysis]].
