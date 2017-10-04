@@ -1,4 +1,4 @@
-Course                  | Description                                                       | Instructor (Actions)| Semester|         
+Course (Type)           | Description                                               | Instructor (Actions) |  Semester / Frequency|         
 ------------------------|-------------------------------------------------------------------|-----------------|---
 [[COSC 1010|COSC-1010]] | Introduction to Computer Science I                                | Anderson        |
 [[COSC 1015|COSC-1015]] | Introduction to Programming for Data Science                      | Gamboa          |
@@ -49,6 +49,11 @@ Course                  | Description                                           
 [[COSC 4950|COSC-4950]] | Senior Design I                                                   | Borowczak       |
 [[COSC 4955|COSC-4955]] | Senior Design II                                                  | Borowczak       |
 
-* (*) Regularly scheduled 4010 courses should get their own number and be added to this list!
-* (CR) Consider for removal
-* (CL) Cross-listed
+* Type
+ *  (T) Theory
+ *  (S) Systems
+ 
+* Actions
+ * (*) Regularly scheduled 4010 courses should get their own number and be added to this list!
+ * (CR) Consider for removal
+ * (CL) Cross-listed
