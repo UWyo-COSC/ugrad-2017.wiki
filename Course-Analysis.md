@@ -50,10 +50,10 @@ Course (Type)           | Description                                           
 [[COSC 4955|COSC-4955]] | Senior Design II                                                  | Borowczak       |
 
 * Type
- *  (T) Theory
- *  (S) Systems
+  * (T) Theory
+  * (S) Systems
  
 * Actions
- * (*) Regularly scheduled 4010 courses should get their own number and be added to this list!
- * (CR) Consider for removal
- * (CL) Cross-listed
+  * (*) Regularly scheduled 4010 courses should get their own number and be added to this list!
+  * (CR) Consider for removal
+  * (CL) Cross-listed
