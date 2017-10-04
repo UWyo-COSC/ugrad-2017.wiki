@@ -13,7 +13,7 @@ Course (Type)           | Description                                        | I
 [[COSC 2409|COSC-2409]] | __________ Programming                             |                   |      |
 [[COSC 3011|COSC-3011]] | Introduction to Software Design                    | Buckner           |      |
 [[COSC 3015|COSC-3015]] | Functional Programming                             | Caldwell          |      |
-[[COSC 3020|COSC-3020]] | Algorithms and Data Structures                     | Kotthoff          |      |
+[[COSC 3020|COSC-3020]] | Algorithms and Data Structures                     | Kotthoff          |      | R
 [[COSC 3050|COSC-3050]] | Ethics for the Computer Professional               | Buckner           |      |
 [[COSC 3100|COSC-3100]] | Computer Science Education Seminar                 | ?????             |      |
 [[COSC 3340|COSC-3340]] | Introduction to Scientific Computing               | Stanescu          |      | CL
@@ -43,19 +43,21 @@ Course (Type)           | Description                                        | I
 [[COSC 4765|COSC-4765]] | Computer Security                                  | Borowczak         |      |
 [[COSC 4780|COSC-4780]] | Principles of Programming Languages                | Caldwell          |      |
 [[COSC 4785|COSC-4785]] | Compiler Construction 1                            | Buckner           |      |
-[[COSC 4790|COSC-4790]] | Programming Language Processors                    |                   |      | (CR)
+[[COSC 4790|COSC-4790]] | Programming Language Processors                    |                   |      | CR
 [[COSC 4820|COSC-4820]] | Database Systems                                   | Gamboa            |      |
-[[COSC 4840|COSC-4840]] | Software Engineering                               |                   |      | (CR)
+[[COSC 4840|COSC-4840]] | Software Engineering                               |                   |      | CR
 [[COSC 4950|COSC-4950]] | Senior Design I                                    | Borowczak         |      |
 [[COSC 4955|COSC-4955]] | Senior Design II                                   | Borowczak         |      |
 
 * Type
   * (T) Theory
   * (S) Systems
+  * (A) Applications
+  * (R) Research
  
  
 * Actions
   * (*) Regularly scheduled 4010 courses should get their own number and be added to this list!
   * (CR) Consider for removal
   * (CL) Cross-listed
-  * (R) Revise
+  * (R) Revise / Replace
