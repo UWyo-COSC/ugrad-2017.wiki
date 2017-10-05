@@ -4,8 +4,6 @@ All meetings are open to the faculty of the Computer Science department.
 
 ## Future Meetings
 
-### October 4, 2017, 2-3pm
-
 ### October 11, 2017, 2-3pm
 
 ### October 25, 2017, 2-3pm
@@ -42,3 +40,25 @@ It was decided that the next steps for the committee should be
 * to prepare CARFs for any courses that merit changes as soon as we're sure that we understand how that particular course will be updated, and
 * to hold regular meetings for the remainder of the semester, with a goal of wrapping up our work by late Fall or early Spring.
 
+### October 4, 2017, 2-3pm
+
+In attendance:
+
+* Allyson Anderson
+* Mike Borowczak
+* Ruben Gamboa
+* Kim Buckner
+
+The focus of this meeting was on the template for analyzing courses. We had a discussion on many of the upper-division courses, and we made the following observations:
+
+* Recommend these courses for removal:
+  * COSC 4100 (Foundations of Computing) in favor of COSC 4200 (Computability and Complexity). We believe that the department's intent in the wake of John Cowles's retirement is to offer 4200 as the only theory course. We have contacted John Hitchcock for clarification, and we have also asked him about the breakdown between automata and complexity theory in 4200. The undergraduate committee is in favor of waiting to remove this course for one year, just to make sure that the department has enough time to make an educated decision on the future of the theory track.
+  * COSC 4350 (System Simulation) last taught by Bailey, maybe 10 years ago.
+  * COSC 4790 (Programming Language Processors) which was last taught by Bauer, maybe 20 years ago.
+  * COSC 4840 (Software Engineering) which has not been taught for years (last taught by Gamboa).
+* Also considered for removal were some courses that are currently cross-listed and believed not to be currently offered:
+  * COSC/MATH/PHIL 4420 (Advanced Logic). After consulting with the Philosophy department, we discovered that this course is *currently* being offered, but for some reason the COSC cross-list did not appear in Banner. Our staff has opened discussions with the staff in Philosophy so that we don't make the same mistake next time the course is offered.
+  * COSC/EE4530 (Digital Image Processing). After consulting with the Electrical and Computer Engineering department, we discovered that this course is offered every other year. Our staff is working with the ECE staff to make sure this course appears as cross-listed the next time it is offered.
+* The committee briefly considered the courses in the artificial intelligence cluster, and we decided that we need to hear from the Artificial Intelligence/Machine Learning faculty to decide which courses we want to keep and which may require significant revision. That is tabled for a future meeting.
+* The committee shared a vision of revising COSC 2030 (Computer Science II) and COSC 3020 (Algorithms and Data Structures) in which 2030 would focus more on data structures, and 3020 would become more of an "analysis of algorithms" course. We even floated the idea of removing the lab component from 3020. After the meeting, we floated this idea by Lars Kotthoff and others who may be teaching 3020, and Lars responded that he feels 3020 should keep a lab component, but that he does not think it needs to follow the current 1030/2030/3020 C++ flavor. In fact, he suggested that 3020 may do its own thing, language wise, perhaps using JavaScript. In any case, there is widespread agreement that 2030 should become the main course where data structures are discussed, and that 3020 should become the "junior level" theory course, building a solid theory core comprising COSC 2300, COSC 3020, and COSC 4200.
+* The committee also reviewed the course analysis of COSC 2300 (Discrete Structures) and COSC 4820 (Database Systems). It was agreed that all committee members would try to complete the course analysis for their 3000- and 4000-level courses by the next meeting of the committee.
