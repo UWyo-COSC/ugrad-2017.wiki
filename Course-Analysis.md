@@ -45,7 +45,7 @@ Course (Type)           | Description                                        | I
 [[COSC 4785|COSC-4785]] | Compiler Construction 1                            | Buckner           |      |
 [[COSC 4790|COSC-4790]] | Programming Language Processors                    |                   |      | CR
 [[COSC 4820|COSC-4820]] | Database Systems                                   | Gamboa            |      |
-[[COSC 4840|COSC-4840]] | Software Engineering                               |                   |      | CR
+[[COSC 4840|COSC-4840]] | ~Software Engineering~                               |                   |      | CR
 [[COSC 4950|COSC-4950]] | Senior Design I                                    | Borowczak         |      |
 [[COSC 4955|COSC-4955]] | Senior Design II                                   | Borowczak         |      |
 
