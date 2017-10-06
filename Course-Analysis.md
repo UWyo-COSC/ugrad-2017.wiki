@@ -9,7 +9,7 @@ Course (Type)           | Description                                        | T
 [[COSC 2000|COSC-2000]] | Undergraduate Topics: Computer Science             |       |                   |      |
 [[COSC 2030|COSC-2030]] | Computer Science II                                | (A)   | Borowczak/Kotthoff| F/S  | R   
 [[COSC 2150|COSC-2150]] | Computer Organization                              | (S)   | Barrett???        |      |
-[[COSC 2300|COSC-2300]] | Discrete Structures                                | (T)   | Gamboa            |      |
+[[COSC 2300|COSC-2300]] | Discrete Structures                                | (T)   | Gamboa            | F/S  |
 [[COSC 2409|COSC-2409]] | __________ Programming                             |       |                   |      | R
 [[COSC 3011|COSC-3011]] | Introduction to Software Design                    | (A)   | Buckner           |      |
 [[COSC 3015|COSC-3015]] | Functional Programming                             | (T)   | Caldwell          |      |
@@ -44,10 +44,10 @@ Course (Type)           | Description                                        | T
 [[COSC 4780|COSC-4780]] | Principles of Programming Languages                | (T)   | Caldwell          |      |
 [[COSC 4785|COSC-4785]] | Compiler Construction 1                            | (A)   | Buckner           |      |
 [[COSC 4790|COSC-4790]] | ~Programming Language Processors~                  |       |                   |      | CR   
-[[COSC 4820|COSC-4820]] | Database Systems                                   | (A)   | Gamboa            |      |
+[[COSC 4820|COSC-4820]] | Database Systems                                   | (A)   | Gamboa            | S    |
 [[COSC 4840|COSC-4840]] | ~Software Engineering~                             |       |                   |      | CR   
-[[COSC 4950|COSC-4950]] | Senior Design I                                    |       | Borowczak         |      |
-[[COSC 4955|COSC-4955]] | Senior Design II                                   |       | Borowczak         |      |
+[[COSC 4950|COSC-4950]] | Senior Design I                                    |       | Borowczak         | F    |
+[[COSC 4955|COSC-4955]] | Senior Design II                                   |       | Borowczak         | S    |
      
 * Type  
   * (M) Mathematics  
