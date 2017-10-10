@@ -1,3 +1,11 @@
+## Executive Summary
+
+* 1010 is a basic introduction to programming course, either with a CS0 or CS1 background. Possible Python, Snap!, JavaScript, or some other language that is very nice to beginners.
+* 2030 is an introduction to OO programming and data structures. It fits nicely in a CS2 context.  Prerequisites: 1010 or equivalent.
+* 1030 is an introduction to high-level systems programming. So this is similar to our 1030 course, but with a focus on memory management. Prerequisites: 1010 or equivalent.
+
+2030 becomes the main prerequisite course to advanced computing, and 3020 loses its special gatekeeper status. We have a "theory track" for majors, consisting of 2300, 3020, 4200. The upper division system courses (OS, networks, Linux programming) have prerequisites of both 1030 and 2030.
+
 ## The Challenge
 
 The 1010-1030-2030 sequence is our "learn-how-to-program" sequence, and it's of supreme importance for our majors and those of other disciplines. However, we have some issues with it:
