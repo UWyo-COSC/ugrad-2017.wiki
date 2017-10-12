@@ -127,3 +127,17 @@ Progress is going slowly on the first of these, but the following courses have n
 In addition, we have started making progress on the 4010 CARFs. We now have a CARF for 
 
 * [x] COSC 4735 Adv Mobile Application Programming
+
+We spent some time discussing the vision for the 1010-1030-2030 sequence. In particular, we discussed [[A Framework for the 1010 1030 2030 Sequence]], as well as Lars's and Mike's vision on the future of 2030-3020. We have broad consensus on the following principles:
+
+* Many of our students fail to demonstrate proficiency with programming in the upper-division courses, e.g., Algorithms, Mobile Programming, Operating Systems, etc.
+* We want to be known as the best "programming" school in the Rocky Mountain region.
+* We want to break up 3020, so that the basic "data structures" are covered in 2030 (which becomes a CS2 course), leaving 3020 as a pure algorithm design course.
+* "Problem solving" needs to be taught somewhere.
+
+We had no consensus on the proposed framework for the 1010-1030-2030 sequence. We did identify some concerns:
+
+* 1010-2030 may not be enough programming to move on to upper division work.
+* 2030 may get overloaded if it has to do both "data structures" and "object-oriented programming", so if 1010 becomes structured programming, that may seriously hurt 2030.
+* 1010 should really cover some problem solving skills.
+
