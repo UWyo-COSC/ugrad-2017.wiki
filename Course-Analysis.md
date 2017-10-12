@@ -8,14 +8,14 @@ Course (Type)           | Description                                        | T
 [[COSC 1200]] | Computer Information Systems                       |       |                   |      | CR   
 [[COSC 2000]] | Undergraduate Topics: Computer Science             |       |                   |      |
 [[COSC 2030]] | Computer Science II                                |  A    | Borowczak/Kotthoff| F/S  | R   
-[[COSC 2150]] | Computer Organization                              |  S    | Ward              |      |
+[[COSC 2150]] | Computer Organization                              |  S    | Ward              | F/S  |
 [[COSC 2300]] | Discrete Structures                                |  T    | Gamboa            | F/S  |
 [[COSC 2409]] | __________ Programming                             |       |                   |      | R
-[[COSC 3011]] | Introduction to Software Design                    |  A    | Buckner           |      |
-[[COSC 3015]] | Functional Programming                             |  T    | Caldwell          |      |
-[[COSC 3020]] | Algorithms and Data Structures                     |  T    | Kotthoff          |      | R   
-[[COSC 3050]] | Ethics for the Computer Professional               |       | Buckner           |      |
-[[COSC 3100]] | Computer Science Education Seminar                 |       | Anderson             |      |
+[[COSC 3011]] | Introduction to Software Design                    |  A    | Buckner           |  F   |
+[[COSC 3015]] | Functional Programming                             |  T    | Caldwell          |  S   |
+[[COSC 3020]] | Algorithms and Data Structures                     |  T    | Kotthoff          | F/S  | R   
+[[COSC 3050]] | Ethics for the Computer Professional               |       | Buckner           |  S   |
+[[COSC 3100]] | Computer Science Education Seminar                 |       | Anderson          |      |
 [[COSC 3340]] | Introduction to Scientific Computing               |  M    | Stanescu          |      | CL   
 [[COSC 3750]] | Linux Programming for System Applications          |  S    | Buckner           |      |
 [[COSC 3900]] | Upper Division Topics in Computer Science          |       |                   |      |
@@ -23,9 +23,9 @@ Course (Type)           | Description                                        | T
 [[COSC 4000]] | Topics in Computer Science for Educators           |       |                   |      |
 [[COSC 4010]] | Special Topics in Computer Science                 |       | (*)               |      |
 [[COSC 4100]] | ~Foundations of Computing~                         |       | Hitchcock???      |      | CR   
-[[COSC 4200]] | Computability and Complexity                       |  T    | Hitchcock         |      |
-[[COSC 4210]] | Analysis and Design of Information Systems         |  A    | Anderson          |      |
-[[COSC 4220]] | Design and Implementation in Emerging Environments |  A    | Anderson          |      |
+[[COSC 4200]] | Computability and Complexity                       |  T    | Hitchcock         |  S   |
+[[COSC 4210]] | Analysis and Design of Information Systems         |  A    | Anderson          |  F   |
+[[COSC 4220]] | Design and Implementation in Emerging Environments |  A    | Anderson          |  S   |
 [[COSC 4340]] | Numerical Methods for Ordinary & Partial Diff. Eq. |  M    | Ginting           |      | CL   
 [[COSC 4350]] | ~System Simulation~                                |       |                   |      | CR   
 [[COSC 4420]] | Advanced Logic                                     |       | Griesmaier        |      | CL   
@@ -35,15 +35,15 @@ Course (Type)           | Description                                        | T
 [[COSC 4555]] | Machine Learning                                   |  I    | Clune/Kotthoff/Lan|      |
 [[COSC 4560]] | Modern Robots and Softbots                         |  I    | Clune/Kotthoff/Lan|      |
 [[COSC 4570]] | Data Mining                                        |  I    | Clune/Kotthoff/Lan|      |
-[[COSC 4730]] | Mobile Application Programming                     |  A    | Ward              |      |
-[[COSC 4735]] | Adv Mobile Application Programming  (4010)         |  A    | Ward              |      |
-[[COSC 4740]] | Operating Systems Design                           |  S    | Ward              |      |
+[[COSC 4730]] | Mobile Application Programming                     |  A    | Ward              |  F   |
+[[COSC 4735]] | Adv Mobile Application Programming  (4010)         |  A    | Ward              |  S   |
+[[COSC 4740]] | Operating Systems Design                           |  S    | Ward              |  F/S |
 [[COSC 4750]] | Systems Programming and Management                 |  S    | Ward              |      |
 [[COSC 4755]] | Network Applications                               |  A    | Ward???           |      |
-[[COSC 4760]] | Computer Networks                                  |  S    | Buckner           |      |
+[[COSC 4760]] | Computer Networks                                  |  S    | Buckner           |  F   |
 [[COSC 4765]] | Computer Security                                  |  S    | Borowczak         |      |
-[[COSC 4780]] | Principles of Programming Languages                |  T    | Caldwell          |      |
-[[COSC 4785]] | Compiler Construction 1                            |  A    | Buckner           |      |
+[[COSC 4780]] | Principles of Programming Languages                |  T    | Caldwell          |  S   |
+[[COSC 4785]] | Compiler Construction 1                            |  A    | Buckner           |  F   |
 [[COSC 4790]] | ~Programming Language Processors~                  |       |                   |      | CR   
 [[COSC 4820]] | Database Systems                                   |  A    | Gamboa            | S    |
 [[COSC 4840]] | ~Software Engineering~                             |       |                   |      | CR   
