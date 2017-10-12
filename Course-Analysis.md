@@ -36,6 +36,7 @@ Course (Type)           | Description                                        | T
 [[COSC 4560|COSC-4560]] | Modern Robots and Softbots                         |  I    | Clune/Kotthoff/Lan|      |
 [[COSC 4570|COSC-4570]] | Data Mining                                        |  I    | Clune/Kotthoff/Lan|      |
 [[COSC 4730|COSC-4730]] | Mobile Application Programming                     |  A    | Ward              |      |
+[[COSC 4735|COSC-4735]] | Adv Mobile Application Programming  (4010)         |  A    | Ward              |      |
 [[COSC 4740|COSC-4740]] | Operating Systems Design                           |  S    | Ward              |      |
 [[COSC 4750|COSC-4750]] | Systems Programming and Management                 |  S    | Ward              |      |
 [[COSC 4755|COSC-4755]] | Network Applications                               |  A    | Ward???           |      |
