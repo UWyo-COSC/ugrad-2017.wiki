@@ -17,6 +17,7 @@ To address this, we are considering a revised framework that has these ideas:
 3. Course C is an introduction to programming with real memory, so it would be similar to our current 1030, but it would really focus on preparing students for dealing with pointers, and maybe a little bit of the memory hierarchy. I’m torn on whether this should be its own course, fully merge with 2150, or some new envisioning that splits the “system programming” track between Course C and a new version of 2150.
 4. Maybe we can offer a 2-hour, purely lab-based course called “Java Programming”?  Its only purpose would be to give students credit for learning Java mostly on their own in preparation for the Mobile App courses, or just to get a job. I think the only other upper-division course that uses Java is my own database course, but I could easily switch that to Python (even if it means I have to use Django for the webapp project.) There could be others, like “C# Programming”, “R Programming”, “Swift Programming”, and so on. I imagine that these would be entirely project based, only labs, no lectures, and taught by grad students.
 
+Note: The rest of this page is unchanged from the meeting, so it archives the original framework.
 
 ## Executive Summary
 
