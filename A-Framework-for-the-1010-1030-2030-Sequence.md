@@ -1,3 +1,23 @@
+## Update: After Undergraduate Committee Meeting on Oct 11th
+
+This document was discussed at the Undergraduate Committee Meeting on Oct 11th, and we discussed some important reservations:
+
+* 1010-2030 may not be enough programming to move on to upper division work.
+* 2030 may get overloaded if it has to do both "data structures" and "object-oriented programming", so if 1010 becomes structured programming, that may seriously hurt 2030.
+* 1010 should really cover some problem solving skills.
+
+To address this, we are considering a revised framework that has these ideas:
+
+1. Course A adopts the CS1 course from Harvey-Mudd.  The advantage here is that the HMC CS1 course covers OOP. Granted, it’s in a later chapter, but it does cover it in connection with game programming, and it covers classes, instances, object identity, state, behavior, subclassing, and overloading. Note that the Harvey-Mudd course is really a CS1 course, not a CS0 course. Moreover, its audience is Harvey-Mudd students, which means engineers and scientists. So adopting this course means that we are saying "no" to the idea of having a computational thinking intro course. In particular, this course would be accessible to STEM students from many different backgrounds, but would probably not be suitable for non-STEM students.
+2. Course B is a CS2 course that we can teach in Python. The reason to stick to Python is to avoid overloading Course B with having to do both data structures and Java/OOP.  I would look at a candidate textbook like 
+
+	* "Data Structures and Algorithms in Python” by Goodrich, Tamassia, and Goldwasser
+	* “Data Structures and Algorithms with Python” by Lee and Hubbard
+
+3. Course C is an introduction to programming with real memory, so it would be similar to our current 1030, but it would really focus on preparing students for dealing with pointers, and maybe a little bit of the memory hierarchy. I’m torn on whether this should be its own course, fully merge with 2150, or some new envisioning that splits the “system programming” track between Course C and a new version of 2150.
+4. Maybe we can offer a 2-hour, purely lab-based course called “Java Programming”?  Its only purpose would be to give students credit for learning Java mostly on their own in preparation for the Mobile App courses, or just to get a job. I think the only other upper-division course that uses Java is my own database course, but I could easily switch that to Python (even if it means I have to use Django for the webapp project.) There could be others, like “C# Programming”, “R Programming”, “Swift Programming”, and so on. I imagine that these would be entirely project based, only labs, no lectures, and taught by grad students.
+
+
 ## Executive Summary
 
 * 1010 is a basic introduction to programming course, either with a CS0 or CS1 background. Possible Python, Snap!, JavaScript, or some other language that is very nice to beginners.
