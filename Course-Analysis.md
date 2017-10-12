@@ -1,6 +1,6 @@
 Course (Type)           | Description                                        | Track | Instructor        | Freq | Actions            
 ------------------------|----------------------------------------------------|-------|-------------------|------|--------  
-[[COSC 1010|COSC-1010]] | Introduction to Computer Science I                 |  A    | Anderson          | F/S  | R
+[[COSC 1010 | COSC-1010]] | Introduction to Computer Science I                 |  A    | Anderson          | F/S  | R
 [[COSC 1015|COSC-1015]] | Introduction to Programming for Data Science       |  A    | Gamboa            |      | R
 [[COSC 1030|COSC-1030]] | Computer Science I                                 |  S    | Buckner           | F/S  | R
 [[COSC 1100|COSC-1100]] | Computer Science Principles and Practice           |  A    | Gamboa            |      |
