@@ -8,14 +8,14 @@ Course (Type)           | Description                                        | T
 [[COSC 1200|COSC-1200]] | Computer Information Systems                       |       |                   |      | CR   
 [[COSC 2000|COSC-2000]] | Undergraduate Topics: Computer Science             |       |                   |      |
 [[COSC 2030|COSC-2030]] | Computer Science II                                |  A    | Borowczak/Kotthoff| F/S  | R   
-[[COSC 2150|COSC-2150]] | Computer Organization                              |  S    | Barrett???        |      |
+[[COSC 2150|COSC-2150]] | Computer Organization                              |  S    | Ward              |      |
 [[COSC 2300|COSC-2300]] | Discrete Structures                                |  T    | Gamboa            | F/S  |
 [[COSC 2409|COSC-2409]] | __________ Programming                             |       |                   |      | R
 [[COSC 3011|COSC-3011]] | Introduction to Software Design                    |  A    | Buckner           |      |
 [[COSC 3015|COSC-3015]] | Functional Programming                             |  T    | Caldwell          |      |
 [[COSC 3020|COSC-3020]] | Algorithms and Data Structures                     |  T    | Kotthoff          |      | R   
 [[COSC 3050|COSC-3050]] | Ethics for the Computer Professional               |       | Buckner           |      |
-[[COSC 3100|COSC-3100]] | Computer Science Education Seminar                 |       | ?????             |      |
+[[COSC 3100|COSC-3100]] | Computer Science Education Seminar                 |       | Anderson             |      |
 [[COSC 3340|COSC-3340]] | Introduction to Scientific Computing               |  M    | Stanescu          |      | CL   
 [[COSC 3750|COSC-3750]] | Linux Programming for System Applications          |  S    | Buckner           |      |
 [[COSC 3900|COSC-3900]] | Upper Division Topics in Computer Science          |       |                   |      |
