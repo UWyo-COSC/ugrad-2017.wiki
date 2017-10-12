@@ -4,8 +4,6 @@ All meetings are open to the faculty of the Computer Science department.
 
 ## Future Meetings
 
-### October 11, 2017, 2-3pm
-
 ### October 25, 2017, 2-3pm
 
 ### November 15, 2017, 2-3pm
@@ -63,3 +61,69 @@ The focus of this meeting was on the template for analyzing courses. We had a di
 * The committee briefly considered the courses in the artificial intelligence cluster, and we decided that we need to hear from the Artificial Intelligence/Machine Learning faculty to decide which courses we want to keep and which may require significant revision. That is tabled for a future meeting.
 * The committee shared a vision of revising COSC 2030 (Computer Science II) and COSC 3020 (Algorithms and Data Structures) in which 2030 would focus more on data structures, and 3020 would become more of an "analysis of algorithms" course. We even floated the idea of removing the lab component from 3020. After the meeting, we floated this idea by Lars Kotthoff and others who may be teaching 3020, and Lars responded that he feels 3020 should keep a lab component, but that he does not think it needs to follow the current 1030/2030/3020 C++ flavor. In fact, he suggested that 3020 may do its own thing, language wise, perhaps using JavaScript. In any case, there is widespread agreement that 2030 should become the main course where data structures are discussed, and that 3020 should become the "junior level" theory course, building a solid theory core comprising COSC 2300, COSC 3020, and COSC 4200.
 * The committee also reviewed the course analysis of COSC 2300 (Discrete Structures) and COSC 4820 (Database Systems). It was agreed that all committee members would try to complete the course analysis for their 3000- and 4000-level courses by the next meeting of the committee.
+
+### October 11, 2017, 2-3pm
+
+In attendance:
+
+* Allyson Anderson
+* Ruben Gamboa
+* Lars Kotthoff
+* James Ward
+
+We discussed the two short-term tasks before the committee:
+
+* Wrapping up course analysis for existing courses
+* Converting recurring 4010s into their own course numbers
+
+Progress is going slowly on the first of these, but the following courses have now been analyzed:
+
+* [ ] COSC 1010
+* [ ] COSC 1015
+* [x] COSC 1030
+* [ ] COSC 1100
+* [ ] COSC 1101
+* [ ] COSC 1200
+* [ ] COSC 2000
+* [ ] COSC 2030
+* [x] COSC 2150
+* [x] COSC 2300
+* [ ] COSC 2409
+* [ ] COSC 3011
+* [ ] COSC 3015
+* [ ] COSC 3020
+* [ ] COSC 3050
+* [ ] COSC 3100
+* [ ] COSC 3340
+* [ ] COSC 3750
+* [ ] COSC 3900
+* [ ] COSC 3970
+* [ ] COSC 4000
+* [ ] COSC 4010
+* [ ] COSC 4200
+* [ ] COSC 4210
+* [ ] COSC 4220
+* [ ] COSC 4340
+* [ ] COSC 4420
+* [ ] COSC 4450
+* [ ] COSC 4530
+* [ ] COSC 4550
+* [ ] COSC 4555
+* [ ] COSC 4560
+* [ ] COSC 4570
+* [x] COSC 4730
+* [ ] COSC 4735
+* [x] COSC 4740
+* [ ] COSC 4750
+* [ ] COSC 4755
+* [ ] COSC 4760
+* [ ] COSC 4765
+* [ ] COSC 4780
+* [ ] COSC 4785
+* [x] COSC 4820
+* [ ] COSC 4950
+* [ ] COSC 4955
+
+In addition, we have started making progress on the 4010 CARFs. We now have a CARF for 
+
+* [x] COSC 4735 Adv Mobile Application Programming
