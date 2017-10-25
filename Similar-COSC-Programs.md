@@ -138,6 +138,8 @@ MCDB 4520 | Bioinformatics & Genomics
 
 ## University of Utah
 
+19 courses for 62 hours
+
 ### Core Requirements
 
 Course  | Description
