@@ -59,6 +59,8 @@ CS475    | Parallel Programming
 
 ## University of Colorado
 
+16-18 courses for 58 hours
+
 ### Foundation Courses
 
 Course    | Description
@@ -70,6 +72,12 @@ CSCI 2400 | Computer Systems
 CSCI 3104 | Algorithms
 CSCI 3155 | Principles of Programming Languages
 CSCI 3308 | Software Development Methods and Tools
+
+### Discrete Math
+
+Course    | Description
+----------|------------
+CSCI 2824 | Discrete Structures
 
 ### Core Courses: Choose Six
 
@@ -104,7 +112,7 @@ CSCI 4809 | Computer Animation
 ECEN 2350 | Digital Logic
 TLEN 5842 | Linux Systems Administration (formerly CSCI 4113 or TLEN 5833 Topics; only one of these will count toward the CSEN-BS)
 
-### Additional Courses: Use To Complete 58-Hour Requirement
+### Additional Courses: Use To Complete 58-Hour Requirement (Need 1 or 2)
 
 Course    | Description
 ----------|------------
