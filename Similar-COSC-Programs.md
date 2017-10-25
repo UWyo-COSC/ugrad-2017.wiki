@@ -9,6 +9,8 @@
 
 ## Colorado State University
 
+13 courses for 50 hours
+
 ### Basic Requirements
 
 Course   | Description
