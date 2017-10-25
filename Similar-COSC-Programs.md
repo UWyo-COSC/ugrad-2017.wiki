@@ -1,11 +1,14 @@
 # Peer Institutions
 
-* [Colorado State University](#colorado-state-university)
-* [University of Colorado](#university-of-colorado)
-* [University of Utah](#university-of-utah)
-* [Harvey Mudd College](#harvey-mudd-college)
-* [Texas A&M University](#texas-am-university)
-* [Illinois](#illinois)
+Institution                                                | Courses/Hours Required
+-----------------------------------------------------------|--------------------------
+University of Wyoming                                      | 19 / 57
+[Colorado State University](#colorado-state-university)    | 13 / 50
+[University of Colorado](#university-of-colorado)          | 16-18 / 58
+[University of Utah](#university-of-utah)                  | 19 / 62
+[Harvey Mudd College](#harvey-mudd-college)                | 15 / 44
+[Texas A&M University](#texas-am-university)               | 17 / 51
+[Illinois](#illinois)                                      |
 
 ## Colorado State University
 
