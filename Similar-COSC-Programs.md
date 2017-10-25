@@ -184,10 +184,13 @@ CS 3200 | Scientific Computing
 
 ## Harvey Mudd College
 
+15 courses for 44 hours
+
 ### Foundation Requirement
 
 Course           | Description
 -----------------|------------
+CS 5             | Introduction to Computer Science
 CS 60 (or CS 42) | Principles of Computer Science
 Math 55          | Discrete Mathematics
 CS 70            | Data Structures and Program Development
@@ -202,7 +205,7 @@ CS 121 | Software Development
 CS 131 | Programming Languages
 CS 140 | Algorithms
 
-### Electives: Choose Nine
+### Electives: Choose Three
 
 Course | Description
 -------|------------
