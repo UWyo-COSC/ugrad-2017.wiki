@@ -240,6 +240,8 @@ CS 189 | Programming Practicum (One unit per semester)
 
 ## Texas A&M University
 
+17 courses for 51 hours
+
 ### Core
 
 Course   | Description
