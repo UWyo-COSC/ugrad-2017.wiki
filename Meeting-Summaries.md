@@ -4,8 +4,6 @@ All meetings are open to the faculty of the Computer Science department.
 
 ## Future Meetings
 
-### October 25, 2017, 2-3pm
-
 ### November 15, 2017, 2-3pm
 
 ### December 6, 2017, 2-3pm
@@ -141,3 +139,23 @@ We had no consensus on the proposed framework for the 1010-1030-2030 sequence. W
 * 2030 may get overloaded if it has to do both "data structures" and "object-oriented programming", so if 1010 becomes structured programming, that may seriously hurt 2030.
 * 1010 should really cover some problem solving skills.
 
+### October 25, 2017, 2-3pm
+
+In attendance:
+
+* Allyson Anderson
+* Ruben Gamboa
+* Kim Buckner
+* James Ward
+
+We focused on a framework to think about the 1010-1030-2030 sequence. We decided that most (probably all) courses can be thought of as belonging to one of three areas:
+
+1. Applications
+2. Systems
+3. Theory
+
+The idea is that COSC majors need to study all three areas, but that most people from other disciplines may be interested only in the first. This does offer some clarity on the 1010-1030-2030 sequence, because we can now focus on two of those courses as traditional CS1-CS2 courses that prepare students for upper-level *applications programming*, and leave the third introductory programming course for *systems programming*. Each one of the areas can then continue. For example, a student interested in machine learning may start with CS1-CS2, then proceed straight into upper-level work on AI and ML. COSC students can do that as well, but they need to continue in the other areas. In systems, that may be something like Systems Programming, Computer Organization, Databases, Networks, Advanced Mobile Programming (which focuses on sensors), Operating Systems, and so on. On the theory side, it may be Discrete Math, Algorithms, and Computability. So our majors learn about all three areas, while upper-division classes are available to all students after only a year's worth of preparation.
+
+We have been using the numbers COSC 1010 and COSC 2030 to refer to CS1 and CS2, and COSC 1030 to refer to systems programming 1. We will probably adjust these numbers to emphasize the changing content of the courses.
+
+We also discussed the introductory programming language to be used in CS1/CS2. The committee is divided between the idea of sticking with Java and switching to Python. We see merit in making the switch, but we also see some perils. For instance, there is fear that learning Java will be more difficult to students after learning Python, whereas learning Python after learning Java will be comparatively easier, so we should stick to Java. The committee felt strongly that whatever language we choose for CS1 should be the same language used in CS2. Precisely which language that should be is a complex issue, and the committee decided it should hear from the rest of the faculty before making a final recommendation.
